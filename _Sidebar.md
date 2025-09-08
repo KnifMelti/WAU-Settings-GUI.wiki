@@ -1,0 +1,1 @@
+* [<a href="https://github.com/KnifMelti/WAU-Settings-GUI/wiki">Home</a>](https://github.com/KnifMelti/WAU-Settings-GUI/wiki)
