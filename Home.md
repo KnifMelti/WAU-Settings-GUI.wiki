@@ -5,6 +5,6 @@
 
 ## What Is WAU-Settings-GUI
 #### History of WAU-Settings-GUI
-After a few mentioning some sort of graphical interface for the settings of **WAU**, [@G0rocks](https://github.com/G0rocks) - **Huldar, the Icelandic scout** - requested:<br>
+After a few users mentioning some sort of graphical interface for the settings of **WAU**, [@G0rocks](https://github.com/G0rocks) - **Huldar, the Icelandic scout** - requested:<br>
 [_Allow reconfiguration (settings) after install_](https://github.com/Romanitho/Winget-AutoUpdate/issues/954)
 
