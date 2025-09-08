@@ -1,1 +1,4 @@
-Welcome to the WAU-Settings-GUI wiki!
+What is WAU-Settings-GUI
+## What Is WAU-Settings-GUI
+#### History of WAU-Settings-GUI
+
