@@ -1,7 +1,7 @@
 <p><img src="/KnifMelti/WAU-Settings-GUI/blob/main/Sources/assets/WAU%20Settings%20GUI.png"></p>
 
 1. [What is WAU Settings GUI](https://github.com/KnifMelti/WAU-Settings-GUI/wiki#what-is-wau-settings-gui)
-2. [History Of WAU Settings GUI](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/Home/#history)
+2. [History](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/Home/#history)
 
 ## What is WAU-Settings-GUI
 First and foremost a graphical user interface (**GUI**) for managing every setting when it comes to [Winget-AutoUpdate (**WAU**)](https://github.com/Romanitho/Winget-AutoUpdate)...<br>
