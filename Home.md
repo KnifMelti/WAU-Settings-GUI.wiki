@@ -12,7 +12,7 @@ First and foremost a graphical user interface (**GUI**) for managing every setti
 * 
 * 
 ### History
-After a few users (over the years) mentioning some sort of graphical interface for the settings of **WAU**, [@G0rocks](https://github.com/G0rocks) - **Huldar, the Icelandic scout** - finally made a request:<br>
+After seeing a few users (over the years) mentioning some sort of graphical interface for the settings of **WAU**, [@G0rocks](https://github.com/G0rocks) - **Huldar, the Icelandic scout** - finally made a request:<br>
 [_Allow reconfiguration (settings) after install_](https://github.com/Romanitho/Winget-AutoUpdate/issues/954)
 
 Initially, I responded as a corporate administrator, pointing out that everything proposed could be done locally using **GPO** by importing the **ADMX/ADML** files.
