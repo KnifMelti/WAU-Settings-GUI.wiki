@@ -4,6 +4,10 @@
 2. [History Of WAU Settings GUI](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/Home/#history)
 
 ## What is WAU-Settings-GUI
+First and foremost a graphical user interface (**GUI**) for managing every setting when it comes to [Winget-AutoUpdate (WAU)](https://github.com/Romanitho/Winget-AutoUpdate)...<br>
+...but, it's really so much more than that:
+* An information collector (settings, versions, paths, last run)
+* Screenshot source
 #### History
 After a few users (over the years) mentioning some sort of graphical interface for the settings of **WAU**, [@G0rocks](https://github.com/G0rocks) - **Huldar, the Icelandic scout** - finally made a request:<br>
 [_Allow reconfiguration (settings) after install_](https://github.com/Romanitho/Winget-AutoUpdate/issues/954)
