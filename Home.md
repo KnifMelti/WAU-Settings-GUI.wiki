@@ -3,7 +3,7 @@
 1. [What is WAU Settings GUI](https://github.com/KnifMelti/WAU-Settings-GUI/wiki#what-is-wau-settings-gui)
 2. [History](https://github.com/KnifMelti/WAU-Settings-GUI/wiki#history)
 
-## What is WAU-Settings-GUI
+## What is WAU Settings GUI
 First and foremost a graphical user interface (**GUI**) for managing every setting when it comes to [Winget-AutoUpdate (**WAU**)](https://github.com/Romanitho/Winget-AutoUpdate)...<br>
 ...but, it's really so much more than that:
 * An information collector (settings, versions, paths, last run)
