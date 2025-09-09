@@ -11,7 +11,7 @@ First and foremost a graphical user interface (**GUI**) for managing every setti
 * 
 * 
 * 
-### History
+## History
 After seeing a few users (over the years) mentioning some sort of graphical interface for the settings of **WAU**, [@G0rocks](https://github.com/G0rocks) - **Huldar, the Icelandic scout** - finally made a request:<br>
 [_Allow reconfiguration (settings) after install_](https://github.com/Romanitho/Winget-AutoUpdate/issues/954)
 
@@ -25,4 +25,5 @@ After consulting [Mr Claude](https://claude.ai/) about the feasibility (having j
 The following month was intense, me coding away in **Vibe Style** and making commit after commit (they finally reached **100+**) when the **WAU Repo owner** said it out loud:<br>
 _"../This would be another thing to maintain, for something not requiring daily adjustments./.."_
 
-I came to the same conclusion and decided that this would be a perfect thing for an **add-on** in my own repository, making sure I have something to do when retiring from work in a couple of years.
+I came to the same conclusion and decided that this would be a perfect thing for an **add-on** in my own repository, making sure I have something to do when retiring from work in a couple of years.<br>
+And now **5.5K+** lines of code later, I really do understand the reluctance to integrate this in **WAU**!
