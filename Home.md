@@ -15,7 +15,7 @@ _"../I am assuming that the project is not only built for corporations (since I 
 
 After consulting [Mr Claude](https://claude.ai/) about the feasibility (having just upgraded to a Pro plan), I completed the first version of this **GUI**.
 
-The following month was intense, me coding away in **Vibe Style** and making commit after commit (they finally reached **100+**) but the **WAU Repo owner** finally said it out loud:<br>
+The following month was intense, me coding away in **Vibe Style** and making commit after commit (they finally reached **100+**) when the **WAU Repo owner** said it out loud:<br>
 _"../This would be another thing to maintain, for something not requiring daily adjustments./.."_
 
 I came to the same conclusion and decided that this would be a perfect thing for an **add-on** in my own repository, making sure I have something to do when retiring from work in a couple of years.
