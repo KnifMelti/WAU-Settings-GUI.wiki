@@ -1,9 +1,9 @@
 <p><img src="/KnifMelti/WAU-Settings-GUI/blob/main/Sources/assets/WAU%20Settings%20GUI.png"></p>
 
 1. Professional backstory
-2. [Connection history](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/The-WAU-connection/_edit#connection-history)
+2. [WAU history](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/The-WAU-connection/_edit#wau-history)
 
-## Connection history
+## WAU history
 With issue [#36](https://github.com/Romanitho/Winget-AutoUpdate/issues/36) I started my real journey in **WAU/WinGet** land trying to integrate the work of [@Romanitho](https://github.com/Romanitho) with an embryo of my own...<br>
 ...it ended up with me joining force with his development (and kind of learning PowerShell).
 
