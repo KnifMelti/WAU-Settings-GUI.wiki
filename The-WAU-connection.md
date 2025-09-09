@@ -1,3 +1,6 @@
+1. History
+2. 
+## History
 With issue [#36](https://github.com/Romanitho/Winget-AutoUpdate/issues/36) I started my real journey in **WAU/WinGet** land trying to integrate the work of [@Romanitho](https://github.com/Romanitho) with an embryo of my own...<br>
 ...it ended up with me joining force with this development (and kind of learning PowerShell).
 
