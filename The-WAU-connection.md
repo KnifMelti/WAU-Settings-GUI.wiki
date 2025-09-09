@@ -1,6 +1,6 @@
 <p><img src="/KnifMelti/WAU-Settings-GUI/blob/main/Sources/assets/WAU%20Settings%20GUI.png"></p>
 
-1. Professional need
+1. Professional backstory
 2. [Connection history](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/The-WAU-connection/_edit#connection-history)
 
 ## Connection history
