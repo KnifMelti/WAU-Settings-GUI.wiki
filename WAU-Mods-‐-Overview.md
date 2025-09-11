@@ -22,7 +22,7 @@ Scripts placed in **mods** folder with **AppID** followed by suffix:
 
 - **-install** mod will be used for upgrades too if **-upgrade** doesn't exist
 - `AppID-install.ps1` is recommended because it's used in **both** scenarios
-- If `AppID-preinstall.ps1` returns `$false`, the install/update for that AppID is skipped
+- If `AppID-preinstall.ps1`/`AppID-preuninstall.ps1` returns `$false`, the install/update/uninstall for that AppID is skipped
 - Template for all-purpose mod: `_WAU-notinstalled-template.ps1`
 
 ### Uninstall support (for use with Winget-Install):
