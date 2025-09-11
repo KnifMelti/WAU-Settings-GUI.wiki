@@ -1,7 +1,7 @@
 <p><img src="/KnifMelti/WAU-Settings-GUI/blob/main/Sources/assets/WAU%20Settings%20GUI.png"></p>
 
 1. [Custom Scripts for WAU](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#custom-scripts-for-wau)
-2. [App-specific Mods](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#app-specific-mods-appid-based)
+2. [App-specific Mods](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#app-specific-mods)
 
 ## Custom Scripts for WAU
 
@@ -11,7 +11,7 @@
 - `_WAU-mods-postsys.ps1` can be used for actions at the end of the SYSTEM context WAU process before user run
 - Templates available: `_WAU-mods-template.ps1` and `_WAU-mods-postsys-template.ps1`
 
-## App-specific Mods (AppID-based)
+## App-specific Mods
 
 Scripts placed in **mods** folder with **AppID** followed by suffix:
 
