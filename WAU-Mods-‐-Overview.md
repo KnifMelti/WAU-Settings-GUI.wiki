@@ -22,7 +22,7 @@ Scripts placed in **mods** folder with **AppID** followed by suffix:
 - `AppID-installed.ps1` - Runs after upgrade/install has been confirmed
 - `AppID-notinstalled.ps1` - Runs after a failed upgrade/install
 - `_WAU-notinstalled.ps1` - Global fallback for failed installations (overridden by individual AppID-notinstalled.ps1)
-- Templates available: `_AppID-template.ps1`/`_WAU-notinstalled-template.ps1`
+- Templates available: `_AppID-template.ps1` and `_WAU-notinstalled-template.ps1`
 
 ### Uninstall support (for use with Winget-Install):
 
@@ -32,7 +32,7 @@ Scripts placed in **mods** folder with **AppID** followed by suffix:
 
 - **-install** mod will be used for upgrades too if **-upgrade** doesn't exist
 - `AppID-install.ps1` is recommended because it's used in **both** scenarios
-- If `AppID-preinstall.ps1`/`AppID-preuninstall.ps1` returns `$false`, the install/update/uninstall for that AppID is skipped
+- If `AppID-preinstall.ps1` or `AppID-preuninstall.ps1` returns `$false`, the install/update/uninstall for that AppID is skipped
 
 ## Winget Native Parameters
 
