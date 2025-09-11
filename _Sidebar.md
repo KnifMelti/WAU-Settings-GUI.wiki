@@ -1,4 +1,4 @@
 * [<a href="https://github.com/KnifMelti/WAU-Settings-GUI/wiki">Home</a>](https://github.com/KnifMelti/WAU-Settings-GUI/wiki)
 * [<a href="https://github.com/KnifMelti/WAU-Settings-GUI/wiki/The-WAU-connection">The WAU connection</a>](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/The-WAU-connection)
-* [<a href="https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU Mods-‐-Overview">WAU Mods - Overview</a>](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods)
+* [<a href="https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU Mods-‐-Overview">WAU Mods - Overview</a>](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU Mods-‐-Overview)
 * [<a href="https://github.com/KnifMelti/WAU-Settings-GUI/wiki/KnifMelti-brand">KnifMelti brand</a>](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/KnifMelti-brand)
