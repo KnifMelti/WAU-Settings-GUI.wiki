@@ -1,3 +1,8 @@
+<p><img src="/KnifMelti/WAU-Settings-GUI/blob/main/Sources/assets/WAU%20Settings%20GUI.png"></p>
+
+1. [Custom Script for WAU](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview/_edit#custom-script-for-wau-_wau-modsps1)
+2. [App-specific Mods](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview/_edit#app-specific-mods-appid-based)
+
 ## Custom Script for WAU (_WAU-mods.ps1)
 
 - Placed in **mods** folder and executes if network is active/any version of Winget is installed/WAU is running as SYSTEM
