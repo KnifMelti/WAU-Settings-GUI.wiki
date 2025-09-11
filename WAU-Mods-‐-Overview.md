@@ -1,13 +1,13 @@
 <p><img src="/KnifMelti/WAU-Settings-GUI/blob/main/Sources/assets/WAU%20Settings%20GUI.png"></p>
 
-1. [Custom Script for WAU](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#custom-script-for-wau)
+1. [Custom Scripts for WAU](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#custom-scripts-for-wau)
 2. [App-specific Mods](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#app-specific-mods-appid-based)
 
-## Custom Script for WAU
+## Custom Scripts for WAU
 
 - Placed in **mods** folder and executes if network is active/any version of Winget is installed/WAU is running as SYSTEM
 - If **ExitCode** is **1** from `_WAU-mods.ps1` then **Re-run WAU**
-- **New action-based system** is now supported that allows multiple actions and conditions directly in mod scripts for advanced automation and better control over the WAU process
+- **New action-based system** is now supported that allows multiple actions and conditions directly in mod script for advanced automation and better control over the WAU process
 - `_WAU-mods-postsys.ps1` can be used for actions at the end of the SYSTEM context WAU process before user run
 - Templates available: `_WAU-mods-template.ps1` and `_WAU-mods-postsys-template.ps1`
 
