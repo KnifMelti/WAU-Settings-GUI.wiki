@@ -21,8 +21,8 @@ Scripts placed in **mods** folder with **AppID** followed by suffix:
 - `AppID-upgrade.ps1` or `AppID-install.ps1` - Runs during upgrade/install (before install check)
 - `AppID-installed.ps1` - Runs after upgrade/install has been confirmed
 - `AppID-notinstalled.ps1` - Runs after a failed upgrade/install
-- Templates available: `_AppID-template.ps1`
 - `_WAU-notinstalled.ps1` - Global fallback for failed installations (overridden by individual AppID-notinstalled.ps1)
+- Templates available: `_AppID-template.ps1`/`_WAU-notinstalled-template.ps1`
 
 ### Uninstall support (for use with Winget-Install):
 
