@@ -8,7 +8,7 @@ First and foremost a graphical user interface (**GUI**) for managing every setti
 ...but, it's really so much more than that:
 * An information collector (settings, versions, paths, last run)
 * Screenshot source
-* 
+* **Work in progress...**
 * 
 * 
 ## History
