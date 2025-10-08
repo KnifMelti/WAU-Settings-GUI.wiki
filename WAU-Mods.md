@@ -1,7 +1,7 @@
 <p><img src="/KnifMelti/WAU-Settings-GUI/blob/main/Sources/assets/WAU%20Settings%20GUI.png"></p>
 
-1. [Custom Scripts for WAU](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#custom-scripts-for-wau)
-2. [App-specific Mods](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods-%E2%80%90-Overview#app-specific-mods)
+1. [Custom Scripts for WAU](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods#custom-scripts-for-wau)
+2. [App-specific Mods](https://github.com/KnifMelti/WAU-Settings-GUI/wiki/WAU-Mods#app-specific-mods)
 
 ## Custom Scripts for WAU
 
